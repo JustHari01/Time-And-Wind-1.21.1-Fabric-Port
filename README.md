@@ -22,4 +22,7 @@ The upstream CurseForge listing is [Time & Wind](https://www.curseforge.com/mine
 
 The port updates the project to Minecraft 1.21.1 and Fabric API 0.116.18, including migration of its client/server messages to the current typed payload API. It preserves the upstream ticker, configuration, sleep, and command behavior. The Gradle build and an isolated dedicated-server start/stop check passed. Client rendering and in-game interaction have not yet been tested.
 
+## Project icon
+
+The project icon reuses the original Time & Wind clock artwork linked from the upstream Modrinth project. The upstream project is licensed under GPL-3.0-only and credits Aiefu; CmdrJane maintains the upstream source. The 64x64 PNG was enlarged 6x with nearest-neighbor resampling and centered on a transparent 512x512 canvas with a 64 px margin. The pixel art is unchanged; no generated artwork was used.
 AI assistance was used while adapting the source and preparing the project description; the port is based on and attributes Aiefu's GPL-licensed work.
